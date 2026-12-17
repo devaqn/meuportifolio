@@ -1,7 +1,9 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { ArrowUpRight, Plus } from 'lucide-react'
+import { ArrowUpRight } from 'lucide-react'
 import SecaoTitulo from '@/components/SecaoTitulo'
 import CaseStudy from '@/components/CaseStudy'
+import MapaVivo from '@/components/MapaVivo'
+import { CARTAO, LUZ, endireitar, inclinar } from '@/lib/inclinar'
 import { casos, publicos } from '@/content/projetos'
 import { perfil } from '@/content/perfil'
 import { useReveal } from '@/hooks/useReveal'
@@ -39,35 +41,43 @@ const Work = () => {
   return (
     <section ref={raiz} id="trabalho" className="relative px-6 py-16 md:py-36">
       <div className="mx-auto max-w-6xl md:px-6">
-        <SecaoTitulo num="02" nome="trabalhos" titulo="O que construí">
-          Os quatro primeiros têm código privado, então mostro como são por dentro, sem abrir o código. Clique em um para ver. O resto está no GitHub, aberto para qualquer pessoa.
+        <SecaoTitulo num="04" nome="trabalhos" titulo="Sistemas que construí">
+          Sistemas completos, com código privado. Cada cartão mostra como as partes conversam: clique para ver por dentro.
         </SecaoTitulo>
 
-        <ul className="border-b border-border" data-reveal>
-          {casos.map((p, i) => (
-            <li key={p.id} className="border-t border-border">
+        <ul className="grid gap-6 md:grid-cols-2">
+          {casos.map((p) => (
+            <li key={p.id} data-reveal className="h-full">
               <button
                 type="button"
                 onClick={() => abrir(p.id)}
-                className="group -mx-3 grid w-[calc(100%+1.5rem)] grid-cols-12 items-baseline gap-x-6 gap-y-3 px-3 py-7 text-left transition-colors hover:bg-card/70 md:py-9"
+                onPointerMove={inclinar}
+                onPointerLeave={endireitar}
+                className={`group flex h-full w-full flex-col overflow-hidden rounded-xl border border-border bg-card/40 text-left hover:border-primary/70 ${CARTAO}`}
                 aria-haspopup="dialog"
               >
-                <span className="col-span-2 font-mono text-sm text-muted-foreground md:col-span-1">{String(i + 1).padStart(2, '0')}</span>
-                <div className="col-span-10 md:col-span-6">
-                  <h3 className="text-2xl font-semibold tracking-tight transition-colors group-hover:text-primary md:text-4xl">{p.nome}</h3>
-                  <p className="mt-2 text-pretty text-muted-foreground md:text-lg">{p.linha}</p>
-                </div>
-                <div className="col-span-10 col-start-3 flex flex-wrap gap-1.5 md:col-span-4 md:col-start-auto">
-                  {p.stack.slice(0, 4).map((s) => (
-                    <span key={s} className="rounded border border-border px-2 py-0.5 font-mono text-[11px] text-muted-foreground">
-                      {s}
-                    </span>
-                  ))}
-                </div>
-                <span className="col-span-1 hidden justify-self-end text-muted-foreground transition-all group-hover:rotate-90 group-hover:text-primary md:block">
-                  <Plus className="h-5 w-5" aria-hidden="true" />
-                  <span className="sr-only">Abrir o projeto</span>
+                <span className="block aspect-[2/1] w-full border-b border-border bg-background p-4 [background-image:radial-gradient(hsl(var(--primary)/0.16)_1px,transparent_1px)] [background-size:18px_18px]">
+                  {p.diagrama ? <MapaVivo diagrama={p.diagrama} /> : null}
                 </span>
+                <span className="flex flex-1 flex-col p-5 md:p-6">
+                  <span className="font-mono text-xs text-primary">{p.tipo}</span>
+                  <span className="mt-1.5 text-2xl font-semibold tracking-tight">{p.nome}</span>
+                  <span className="mt-2 text-pretty text-sm leading-relaxed text-muted-foreground">{p.linha}</span>
+                  <span className="mt-4 flex flex-wrap gap-1.5">
+                    {p.stack.slice(0, 5).map((t) => (
+                      <span key={t} className="rounded border border-border px-2 py-0.5 font-mono text-[11px] text-muted-foreground">
+                        {t}
+                      </span>
+                    ))}
+                  </span>
+                  <span className="mt-auto pt-5">
+                    <span className="inline-flex items-center gap-1.5 text-sm font-semibold">
+                    Ver por dentro
+                    <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden="true" />
+                    </span>
+                  </span>
+                </span>
+                <span aria-hidden="true" className={LUZ} />
               </button>
             </li>
           ))}

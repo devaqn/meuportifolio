@@ -3,10 +3,11 @@ import { Menu, X } from 'lucide-react'
 import { perfil } from '@/content/perfil'
 
 const links = [
+  { rotulo: 'sites', id: 'sites' },
+  { rotulo: 'como ajudo', id: 'faco' },
   { rotulo: 'sobre', id: 'sobre' },
   { rotulo: 'trabalhos', id: 'trabalho' },
   { rotulo: 'números', id: 'git' },
-  { rotulo: 'como ajudo', id: 'faco' },
   { rotulo: 'contato', id: 'contato' },
 ]
 
@@ -58,11 +59,16 @@ const Navbar = () => {
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-border/70 bg-background/80 backdrop-blur-md">
       <nav className="mx-auto flex h-14 max-w-6xl items-center justify-between px-6" aria-label="Navegação principal">
-        <a href="#inicio" className="flex items-center gap-2.5 font-mono text-sm font-medium tracking-tight" aria-label={`${perfil.handle}, início`}>
-          <img src="/favicon.svg" alt="" width={26} height={26} className="h-[26px] w-[26px]" />
-          <span>
+        <a href="#inicio" className="group flex items-center gap-2.5" aria-label={`${perfil.handle}, início`}>
+          <img
+            src="/icone.png"
+            alt=""
+            width={34}
+            height={34}
+            className="h-[34px] w-[34px] transition-transform duration-300 group-hover:-rotate-12 group-hover:scale-110"
+          />
+          <span className="text-lg font-bold tracking-tight">
             {perfil.handle}
-            <span className="text-primary">_</span>
           </span>
         </a>
 

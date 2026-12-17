@@ -24,9 +24,9 @@ export const perfil = {
   },
 
   hero: {
-    etiqueta: 'Recife, PE · desenvolvedor de sistemas',
+    etiqueta: 'Recife, PE · sites e sistemas',
     resumo:
-      'Crio sistemas e robôs de WhatsApp para pequenos negócios: o que atende o cliente, marca horário, cobra e organiza o dia.',
+      'Crio sites, sistemas e robôs de WhatsApp para pequenos negócios: do site que apresenta a empresa ao atendimento que marca horário e cobra.',
   },
 
   /** Frase grande da seção "sobre", revelada palavra por palavra na rolagem. */
@@ -36,7 +36,7 @@ export const perfil = {
   sobre: [
     'Sou o Pedro, de Recife. Faço a parte que o cliente não vê: o sistema por trás do aplicativo, do robô de WhatsApp e do painel que o dono do negócio usa. Quando o projeto pede inteligência artificial, coloco ela para responder e organizar os atendimentos.',
     'Trabalho muito com barbearia, restaurante, consultório e tabacaria. Pedido, horário marcado, cobrança e aviso chegam pelo WhatsApp, e o pagamento entra por Pix ou cartão. Já conectei Mercado Pago, Asaas, Stripe e o Open Finance, que lê o extrato do banco com a autorização do cliente.',
-    'Estudo Análise e Desenvolvimento de Sistemas na UNIFBV e fiz o técnico na mesma área no SENAI. O que posso mostrar eu deixo aberto no GitHub, com testes automáticos. Os números mais abaixo foram contados lá, com a data.',
+    'Estudo Análise e Desenvolvimento de Sistemas na UNIFBV e fiz o técnico na mesma área no SENAI. O que posso mostrar eu deixo aberto no GitHub, boa parte com testes automáticos. Os números mais abaixo foram contados lá, com a data.',
   ],
 
   fatos: [
@@ -49,6 +49,11 @@ export const perfil = {
   ],
 
   faco: [
+    {
+      titulo: 'Site para o seu negócio',
+      texto: 'Uma página com a cara da sua empresa, que abre bem no celular e leva o cliente direto para o seu WhatsApp.',
+      exemplo: null,
+    },
     {
       titulo: 'Robô de WhatsApp que atende, marca horário e cobra',
       texto: 'O cliente pede, agenda e paga na conversa que já está aberta no celular.',

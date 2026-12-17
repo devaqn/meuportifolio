@@ -6,12 +6,12 @@
  */
 
 export const medicao = {
-  data: '03/10/2026',
-  data_iso: '2026-10-03',
+  data: '17/12/2026',
+  data_iso: '2026-12-17',
   populacao: 64,
-  repositorios: { total: 124, publicos: 66 },
-  testes: { casos: 717, repos: 23 },
-  ci: { repos: 15, verdes: 11 },
+  repositorios: { total: 171, publicos: 66 },
+  testes: { casos: 627, repos: 23 },
+  ci: { repos: 15, verdes: 15 },
   docker: 9,
 } as const
 
@@ -23,9 +23,9 @@ export const stackNoGit = [
   { nome: 'pino', repos: 20, oQueE: 'registra o que o sistema fez' },
   { nome: 'Tailwind', repos: 18, oQueE: 'estilo visual das telas' },
   { nome: 'Vitest', repos: 16, oQueE: 'roda os testes automáticos' },
+  { nome: 'Baileys', repos: 15, oQueE: 'conecta o sistema ao WhatsApp' },
   { nome: 'Express', repos: 14, oQueE: 'servidor web' },
   { nome: 'Prisma', repos: 13, oQueE: 'conversa com o banco de dados' },
-  { nome: 'Baileys', repos: 13, oQueE: 'conecta o sistema ao WhatsApp' },
   { nome: 'Fastify', repos: 12, oQueE: 'servidor web, mais rápido' },
 ] as const
 

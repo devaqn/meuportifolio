@@ -37,7 +37,7 @@ const About = () => {
     <section ref={raiz} id="sobre" className="relative px-6 py-20 md:py-40">
       <div className="mx-auto max-w-6xl md:px-6">
         <p className="font-mono text-xs uppercase tracking-[0.18em] text-muted-foreground" data-reveal>
-          <span className="text-primary">01</span> / sobre
+          <span className="text-primary">03</span> / sobre
         </p>
 
         <h2 ref={frase} className="mt-6 max-w-4xl text-balance text-3xl font-semibold leading-[1.15] tracking-tight md:text-5xl lg:text-6xl">

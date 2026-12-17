@@ -4,6 +4,7 @@ import { ArrowLeft, ArrowUpRight } from 'lucide-react'
 import { demos } from '@/content/demos'
 import { perfil } from '@/content/perfil'
 import { useReveal } from '@/hooks/useReveal'
+import { BalaoWhatsApp } from '@/components/BalaoWhatsApp'
 
 const TITULO = 'Demonstrações de sites | Pedro Miguel'
 
@@ -57,10 +58,10 @@ const Demos = () => {
               Sites feitos sob medida para negócios locais
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-              Cada um foi montado com as cores, as fotos e os textos que o próprio negócio já publica. Abra, mexa e peça pelo botão do WhatsApp para ver como o pedido chega.
+              Cada um começou como uma demonstração para um negócio de verdade, pensada no jeito como ele vende. Abra, mexa e faça um pedido: o site funciona do começo ao fim.
             </p>
             <p className="mt-4 max-w-2xl font-mono text-xs leading-relaxed text-muted-foreground">
-              São demonstrações. Preços, horários e textos que ainda não foram confirmados com o dono aparecem como exemplo.
+              Para proteger os clientes, marcas, fotos, telefones e endereços foram trocados por fictícios. O botão de WhatsApp de cada demo vai para um número de exemplo.
             </p>
           </header>
 
@@ -156,6 +157,8 @@ const Demos = () => {
           </p>
         </div>
       </footer>
+
+      <BalaoWhatsApp />
     </>
   )
 }

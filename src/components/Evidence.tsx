@@ -50,7 +50,7 @@ const Evidence = () => {
   return (
     <section ref={raiz} id="git" className="relative px-6 py-16 md:py-36">
       <div className="mx-auto max-w-6xl md:px-6">
-        <SecaoTitulo num="03" nome="números" titulo="Os números saem do meu GitHub">
+        <SecaoTitulo num="05" nome="números" titulo="Os números saem do meu GitHub">
           O GitHub é onde programadores guardam seus projetos. Contei em {medicao.data}, nos {medicao.populacao} projetos públicos que são meus, sem cópias de outras pessoas. O que é privado não entra na conta.
         </SecaoTitulo>
 

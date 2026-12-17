@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://portfoliodevaqn.netlify.app/sitemap.xml
+Sitemap: https://devaqn.site/sitemap.xml

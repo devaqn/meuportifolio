@@ -28,8 +28,8 @@ const Contact = () => {
 
   return (
     <section ref={raiz} id="contato" className="relative px-6 pb-14 pt-16 md:pt-36">
-      <div className="mx-auto max-w-6xl md:px-6">
-        <SecaoTitulo num="05" nome="contato" titulo="Fala comigo">
+      <div className="relative mx-auto max-w-6xl md:px-6">
+        <SecaoTitulo num="06" nome="contato" titulo="Fala comigo">
           Se você tem um negócio que vive no WhatsApp, ou precisa de um sistema, me manda uma mensagem.
         </SecaoTitulo>
 
