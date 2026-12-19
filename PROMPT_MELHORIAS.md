@@ -4,7 +4,7 @@
 
 ## Contexto do projeto
 
-Stack atual: React + TypeScript + Vite + Tailwind + GSAP (ScrollTrigger/Flip), componentes shadcn/ui. Estrutura em `src/components/` (Hero, About, Projects, Services, Navbar, Footer). Deploy no Netlify (`portfoliodevaqn.netlify.app`).
+Stack atual: React + TypeScript + Vite + Tailwind + GSAP (ScrollTrigger/Flip), componentes shadcn/ui. Estrutura em `src/components/` (Hero, About, Projects, Services, Navbar, Footer). Deploy no Netlify (`devaqn.site`).
 
 Perfil real do dono (do GitHub): **Back-End Developer focused on APIs, automation and system integration**. Forte em Node.js, bots de WhatsApp (Baileys), automações, painéis internos, integrações com IA (Claude/GPT/Gemini), PostgreSQL, e infraestrutura Linux/PM2/VPS.
 

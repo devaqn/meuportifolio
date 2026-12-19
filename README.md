@@ -1,6 +1,6 @@
 # Portfólio do Pedro Miguel
 
-Meu portfólio, no ar em [portfoliodevaqn.netlify.app](https://portfoliodevaqn.netlify.app). É uma página única em React com animações de rolagem feitas com GSAP.
+Meu portfólio, no ar em [devaqn.site](https://devaqn.site). É uma página única em React com animações de rolagem feitas com GSAP.
 
 A ideia do site é que qualquer pessoa entenda o que eu faço, mesmo sem ser da área. Por isso os textos usam palavras comuns, cada projeto tem uma janela que explica como ele é por dentro, e os números da seção "números" saem do meu GitHub, com a data da medição.
 
