@@ -12,10 +12,10 @@ export const perfil = {
   cidade: 'Recife, PE',
 
   email: 'pedromiguelaqn@gmail.com',
-  telefone: '(81) 99819-1625',
+  telefone: '(81) 99779-6004',
   links: {
     whatsapp:
-      'https://wa.me/5581998191625?text=Ol%C3%A1%2C%20Pedro!%20Vi%20seu%20portf%C3%B3lio%20e%20queria%20conversar%20sobre%20um%20projeto.',
+      'https://wa.me/5581997796004?text=Ol%C3%A1%2C%20Pedro!%20Vi%20seu%20portf%C3%B3lio%20e%20queria%20conversar%20sobre%20um%20projeto.',
     github: 'https://github.com/devaqn',
     linkedin: 'https://www.linkedin.com/in/pedro-miguel-5b66a72b5',
     instagram: 'https://www.instagram.com/pedromiguel.aqn/',
